@@ -1,4 +1,4 @@
-# Resistor Coloe Band Calculator
+# Resistor Color Band Calculator
 
 A CLI TOOL THAT CALCULATE RESISTANCE OF A RESISTOR FROM COLOR BAND INPUTS.
 
